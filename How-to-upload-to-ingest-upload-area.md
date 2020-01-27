@@ -32,3 +32,5 @@ aws s3 ls s3://<insert your credentials here>
 ```
 
 For troubleshooting and more information on how to interact with s3 buckets using the AWS CLI see: https://docs.aws.amazon.com/cli/latest/userguide/cli-services-s3.html
+
+If you get stuck at any stage, don't hesitate to contact wrangler-team@data.humancellatlas.org
