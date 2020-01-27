@@ -28,7 +28,7 @@ This command copies the entire contents of the current directory to the s3 bucke
 
 To list the contents of the bucket you can run
 ```
-aws s3 ls s3://<insert your credentials here>
+aws s3 ls s3://<insert your credentials here> --no-sign-request
 ```
 
 For troubleshooting and more information on how to interact with s3 buckets using the AWS CLI see: https://docs.aws.amazon.com/cli/latest/userguide/cli-services-s3.html
