@@ -1,5 +1,6 @@
 ## Prerequisites
 
+### AWS CLI
 The user must have the AWS CLI tool installed on their system. I guide for how to install it can be found here:
 
 Linux/Mac users:
@@ -8,7 +9,12 @@ https://docs.aws.amazon.com/cli/latest/userguide/install-bundle.html#install-bun
 Windows users:
 https://docs.aws.amazon.com/cli/latest/userguide/install-windows.html
 
-The user must also have an `s3` url, i.e. a string that starts with `s3://...` that will be inserted into the command below.
+### s3 url
+The user must also have an `s3` url, i.e. an address for the upload location that starts with `s3://`. 
+
+This address is unique to your dataset and will be inserted into the command below. 
+
+If you do not have this url please contact wrangler-team@data.humancellatlas.org.
 
 ## Step-by-step
 
