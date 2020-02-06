@@ -26,6 +26,14 @@ AWS Secret Access Key [None]: <insert provided Secret Access Key here>
 Default region name [None]: <preferred region>
 Default output format [None]: text
 ```
+For example:
+```
+$ aws configure --profile hca_upload
+AWS Access Key ID [None]: AKIAI44QH8DHBEXAMPLE
+AWS Secret Access Key [None]: je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY
+Default region name [None]: us-east-1
+Default output format [None]: text
+```
 
 For full documentation on how to configure the aws cli see: [Configuring the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-configure.html)
 
@@ -37,7 +45,7 @@ This address is unique to your dataset and will be inserted into the command bel
 
 If you do not have this url please contact wrangler-team@data.humancellatlas.org.
 
-## Step-by-step
+## Uploading the files to the s3 bucket
 
 1. Change directory to the location where the files you want to upload are located
 2. Run
