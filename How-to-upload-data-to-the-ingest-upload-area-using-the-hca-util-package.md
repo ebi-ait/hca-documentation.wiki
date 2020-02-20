@@ -2,24 +2,25 @@
 
 ### hca-util
 
-The hca-util is a command line based tool that assists with data upload to HCA s3 upload areas. To be able to use hca-util you will need:
+The hca-util is a command line based tool that assists with data upload to HCA DCP upload areas. To be able to use hca-util you will need:
 
-* a unique folder identifier that identifies your personal upload area, it will look something like `72ca5e3f-dacf-427a-a8a4-ecf15789006d`. This should be kept secure and not shared with others.
-* a pair of access keys which look something like: `AKIAI44QH8DHBEXAMPLE` & `je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY`
+* Python3 installed on your computer
+* a unique folder identifier that identifies your personal upload area. This should be kept secure and not shared with others outside your research group. e.g. `72ca5e3f-dacf-427a-a8a4-ecf15789006d`. 
+* a pair of access keys e.g. `AKIAI44QH8DHBEXAMPLE` & `je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY`
 
 If you don't have this information, please email wrangler-team@data.humancellatlas.org to obtain these credentials.
 
-#### Installing the tool
+#### Installation
 
-In your command line run the command
+In your terminal run the following command to install `hca-util`
 
 ```
 pip install hca-util
 ```
 
-#### Configuring hca-util
+#### Configuration
 
-Once installed start the tool by typing the following in your terminal.
+Once installed start the tool by typing the following in your terminal. If you are ready to upload files now it is best to change to the directory where you have saved all the files you want to upload.
 ```
 hca-util
 ```
