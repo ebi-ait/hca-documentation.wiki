@@ -12,10 +12,20 @@ If you don't have this information, please email wrangler-team@data.humancellatl
 
 #### Installation
 
+Check that you have python3 installed by entering the following in your terminal
+```
+which python3
+```
+It should return the location of your python installation e.g.
+```
+/path/to/bin/python3
+```
+If you don't have python3, please install. https://realpython.com/installing-python/
+
 In your terminal run the following command to install `hca-util`
 
 ```
-pip install hca-util
+pip3 install hca-util
 ```
 
 #### Configuration
