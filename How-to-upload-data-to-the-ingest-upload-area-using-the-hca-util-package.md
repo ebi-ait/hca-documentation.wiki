@@ -57,9 +57,15 @@ Selected 72ca5e3f-dacf-427a-a8a4-ecf15789006d
 
 Once your folder is selected you can use the upload command upload the files related to your project into the folder. Files can be specified as a space delimited list of strings that specify the path of each file or all files from a directory can be uploaded by typing `.`.
 ```
-hca> upload sample1_R1.fastq.gz
+hca> upload /path/to/file/sample1_R1.fastq.gz
 Uploading...
-done.
+/path/to/file/Retina_Wong_scRNA_Sample3_R1.fastq.gz 2845965046 / 2845965046.0  (100.00%)Done.
+
+ls
+hca> upload .
+Uploading...
+Retina_Wong_scRNA_Sample3_R1.fastq.gz  2845965046 / 2845965046.0  (100.00%)Done.
+
 ```
 If you have any issues with uploading files or using the hca-util tool, please email wrangler-team@data.humancellatlas.org.
 
