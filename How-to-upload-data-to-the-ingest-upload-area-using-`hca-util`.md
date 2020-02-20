@@ -38,8 +38,11 @@ config <YOUR ACCESS KEY> <YOUR SECRET KEY>
 This would look something like:
 ```
 hca> config AKIAI44QH8DHBEXAMPLE je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY
-
+Credentials saved.
+hca>
 ```
+#### Selecting your folder
+
 Once configured, you need to select your upload area using the folder identifier you have been provided.
 ```
 hca> select <YOUR FOLDER IDENTIFIER>
@@ -47,11 +50,17 @@ hca> select <YOUR FOLDER IDENTIFIER>
 For example:
 ```
 hca> select 72ca5e3f-dacf-427a-a8a4-ecf15789006d
+Selected 72ca5e3f-dacf-427a-a8a4-ecf15789006d
+```
 
+#### Uploading files
+
+Once your folder is selected you can use the upload command upload the files related to your project into the folder. Files can be specified as a space delimited list of strings that specify the path of each file or all files from a directory can be uploaded by typing `.`.
 ```
-Once your folder is selected you can use the upload command upload the files related to your project into the folder. Files can be specified as a space delimited list of strings or all files from a directory can be uploaded.
+hca> upload sample1_R1.fastq.gz
+Uploading...
+done.
 ```
-hca> upload 
-```
+If you have any issues with uploading files or using the hca-util tool, please email wrangler-team@data.humancellatlas.org.
 
 Source code on github here: https://github.com/ebi-ait/hca-util
