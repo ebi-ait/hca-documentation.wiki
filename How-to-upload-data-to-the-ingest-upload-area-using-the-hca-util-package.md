@@ -60,15 +60,24 @@ hca> dir
 
 #### Uploading files
 
-Once your folder is selected you can use the upload command upload the files related to your project into the folder. Files can be specified as a space delimited list of strings that specify the path of each file or all files from a directory can be uploaded by typing `.`. If files have spaces they must be identified in quotes. 
+Once your folder is selected you can use the `upload` command upload the files related to your project into the folder. Files can be specified as a space delimited list of strings that specify the path of each file or all files from a directory can be uploaded by typing `.`. If files have spaces they must be enclosed in quotes. 
 ```
+# upload a single file
 hca> upload /path/to/file/sample1_R1.fastq.gz
 Uploading...
 /path/to/file/sample1_R1.fastq.gz 2845965046 / 2845965046.0  (100.00%)Done.
 
+# upload all files in current directory
 hca> upload .
 Uploading...
 sample1_R1.fastq.gz  2845965046 / 2845965046.0  (100.00%)Done.
+```
+
+To check if all the files you expected to upload are present in your upload area use the `list` command
+
+```
+hca> list 72ca5e3f-dacf-427a-a8a4-ecf15789006d
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R1.fastq.gz
 ```
 
 If you have any issues with uploading files or using the hca-util tool, please email wrangler-team@data.humancellatlas.org.
