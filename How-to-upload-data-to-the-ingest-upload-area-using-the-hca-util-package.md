@@ -61,13 +61,16 @@ hca> dir
 #### Uploading files
 
 Once your folder is selected you can use the `upload` command upload the files related to your project into the folder. Files can be specified as a space delimited list of strings that specify the path of each file or all files from a directory can be uploaded by typing `.`. If files have spaces they must be enclosed in quotes. 
+
+Upload a single file
 ```
-# upload a single file
 hca> upload /path/to/file/sample1_R1.fastq.gz
 Uploading...
 /path/to/file/sample1_R1.fastq.gz 2845965046 / 2845965046.0  (100.00%)Done.
+```
 
-# upload all files in current directory
+Upload all files in current working directory
+```
 hca> upload .
 Uploading...
 sample1_R1.fastq.gz  2845965046 / 2845965046.0  (100.00%)Done.
