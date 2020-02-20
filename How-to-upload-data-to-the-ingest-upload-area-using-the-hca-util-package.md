@@ -84,6 +84,9 @@ hca> list 72ca5e3f-dacf-427a-a8a4-ecf15789006d
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R1.fastq.gz
 ```
 
+#### Deleting files
+
+
 If you have any issues with uploading files or using the hca-util tool, please email wrangler-team@data.humancellatlas.org.
 
 Source code on github here: https://github.com/ebi-ait/hca-util
