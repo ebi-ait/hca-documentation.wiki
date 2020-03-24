@@ -136,7 +136,7 @@ _Note that the `-o` needs to come before the `-f` OR after all the filenames._
 To delete files from your upload area use the `delete` command.
 
 ```
-delete sample1_R1.fastq.gz
+hca-util delete sample1_R1.fastq.gz
 Deleting...
 Deleting 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R1.fastq.gz
 ```
