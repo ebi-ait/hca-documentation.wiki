@@ -109,12 +109,12 @@ enrichment protocol.pdf 354 / 354.0  (100.00%)
 ```
 _Note: If you change your mind and wish to cancel the upload hit `ctrl` + `z` to cancel the upload.
 
-To check if all the files you expected to upload are present in your upload area use the `list` command with your folder identifier. 
+To check if all the files you expected to upload are present in your upload area use the `list` command
 
 This should look something like: 
 
 ```
-hca-util list 72ca5e3f-dacf-427a-a8a4-ecf15789006d
+hca-util list
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R1.fastq.gz
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R2.fastq.gz
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample2_R1.fastq.gz
