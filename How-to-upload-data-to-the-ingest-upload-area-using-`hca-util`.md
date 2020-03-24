@@ -40,9 +40,7 @@ pip3 install hca-util
 Once installed, you can see the available commands by typing the following command in your terminal. 
 
 ```shell script
-$ hca-util -h
-usage: hca-util [-h] [--profile PROFILE]
-                   {config,create,select,dir,clear,list,upload,download,delete}
+hca-util -h
 ```
 
 The first time you use the tool it will need to be configured. To configure use the following command with the `AWS access key` and `AWS secret key` that you should have received via email.
