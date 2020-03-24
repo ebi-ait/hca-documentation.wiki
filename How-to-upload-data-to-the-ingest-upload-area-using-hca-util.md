@@ -11,7 +11,7 @@ The hca-util is a command line based tool that assists with data upload to HCA D
 1. Your AWS access key e.g. `AKIAI44QH8DHBEXAMPLE`
 1. Your AWS secret key e.g. `je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY`
 
-#### Installation
+## Installation
 
 Check that you have Python 3 installed by opening a terminal and running the following command:
 
@@ -35,7 +35,7 @@ Once you have installed Python 3, in your terminal run the following command to 
 pip3 install hca-util
 ```
 
-#### Configuration
+## Configuration
 
 Once installed, you can see the available commands by typing the following command in your terminal. 
 
@@ -57,9 +57,9 @@ Credentials saved.
 Valid credentials
 ```
 
-#### Selecting your folder
+## Selecting your folder
 
-Once configured, you need to select your upload area using the folder identifier you have been provided via email.
+Once configured, you need to `select` your upload area using the folder identifier you have been provided via email.
 
 ```
 hca-util select <YOUR FOLDER IDENTIFIER>
@@ -78,7 +78,7 @@ $hca-util dir
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/
 ```
 
-#### Uploading files
+## Uploading files
 
 Once your folder is selected you can use the `upload` command upload the files related to your project into the folder. 
 
@@ -131,7 +131,7 @@ Uploading...
 
 _Note that the `-o` needs to come before the `-f` OR after all the filenames._
 
-#### Deleting files
+## Deleting files
 
 To delete files from your upload area use the `delete` command.
 
@@ -143,7 +143,7 @@ Deleting 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R1.fastq.gz
 
 If you cannot delete files from your upload area but would like to, please email wrangler-team@data.humancellatlas.org.
 
-#### Help!
+## Help!
 
 If you have any issues with uploading files or using the hca-util tool, please email wrangler-team@data.humancellatlas.org.
 
