@@ -137,11 +137,35 @@ Uploading...
 
 To delete files from your upload area use the `delete` command.
 
+To delete a single file or list of specified files, use the `delete` command with the `-f` flag.
+
 ```
-$ hca-util delete sample1_R1.fastq.gz
+hca-util delete -f <FILENAME>
+```
+
+For example:
+
+```
+$ hca-util delete -f sample1_R1.fastq.gz
 Deleting...
-Deleting 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R1.fastq.gz
+Deleting 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R1.fastq.gz  Done.
 ```
+
+To delete all files in the selected directory, use the `-a` flag with the `delete` command. For example:
+
+```
+$ hca-util delete -a
+Deleting...
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R2.fastq.gz
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample2_R1.fastq.gz
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample2_R2.fastq.gz
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/dissociation protocol.pdf
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/enrichment protocol.pdf
+$ hca-util list
+6f715cc6-e520-444a-af1d-7918bed87bb0/
+No item
+```
+
 
 If you cannot delete files from your upload area but would like to, please email wrangler-team@data.humancellatlas.org.
 
