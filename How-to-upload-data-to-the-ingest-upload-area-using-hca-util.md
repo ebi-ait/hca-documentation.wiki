@@ -107,7 +107,10 @@ sample2_R2.fastq.gz  2845965046 / 2845965046.0  (100.00%)
 dissociation protocol.pdf 354 / 354.0  (100.00%)
 enrichment protocol.pdf 354 / 354.0  (100.00%)
 ```
+
 _Note: If you change your mind and wish to cancel the upload hit `ctrl` + `z` to cancel the upload.
+
+Note that you can only upload files. You cannot create directories in the upload area.
 
 To check if all the files you expected to upload are present in your upload area use the `list` command
 
