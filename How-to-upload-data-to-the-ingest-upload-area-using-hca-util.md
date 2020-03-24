@@ -95,7 +95,8 @@ Uploading...
 /path/to/file/dissociation protocol.pdf 354 / 354.0  (100.00%)
 /path/to/file/enrichment protocol.pdf 354 / 354.0  (100.00%)
 ```
-Upload all files in current working directory
+
+To upload all files in your current working directory, you specify the `-a` flag as follows:
 
 ```
 $ hca-util upload -a
@@ -105,7 +106,7 @@ sample1_R2.fastq.gz  2845965046 / 2845965046.0  (100.00%)
 sample2_R1.fastq.gz  2845965046 / 2845965046.0  (100.00%)
 sample2_R2.fastq.gz  2845965046 / 2845965046.0  (100.00%)
 dissociation protocol.pdf 354 / 354.0  (100.00%)
-/path/to/file/enrichment protocol.pdf 354 / 354.0  (100.00%)
+enrichment protocol.pdf 354 / 354.0  (100.00%)
 ```
 
 To check if all the files you expected to upload are present in your upload area use the `list` command with your folder identifier. 
