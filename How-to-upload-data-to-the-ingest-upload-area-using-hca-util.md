@@ -162,7 +162,7 @@ Deleting...
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/dissociation protocol.pdf
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/enrichment protocol.pdf
 $ hca-util list
-6f715cc6-e520-444a-af1d-7918bed87bb0/
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/
 No item
 ```
 
