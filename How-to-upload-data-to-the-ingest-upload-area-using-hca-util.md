@@ -2,7 +2,7 @@
 
 ### hca-util
 
-The hca-util is a command line based tool that assists with data upload to HCA DCP upload areas. To be able to use hca-util you will need:
+The hca-util is a command line based tool that assists with data upload to HCA upload areas. To be able to use hca-util you will need:
 
 1. Python3 installed on your computer
 1. Credential information emailed to you by your wrangler. If you don't have the following information, please email wrangler-team@data.humancellatlas.org to obtain these credentials.
