@@ -8,7 +8,7 @@ The hca-util is a command line based tool that assists with data upload to HCA u
 1. Credential information emailed to you by your wrangler. If you don't have the following information, please email wrangler-team@data.humancellatlas.org to obtain these credentials.
 1. A unique folder identifier that identifies your personal upload area. This should be kept secure and not shared with others outside your research group. e.g. `72ca5e3f-dacf-427a-a8a4-ecf15789006d`
 1. Your AWS access key e.g. `AKIAI44QH8DHBEXAMPLE`
-1. Your AWS secret key e.g. `je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY`
+1. Your AWS secret key e.g. `je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY`. Keep this key safe and do not pass it to users who should not have access to upload files or see the files you have uploaded. In particular, do not record this key in any public place such as a public Github repository.
 
 ## Installation
 
