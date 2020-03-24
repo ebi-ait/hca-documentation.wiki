@@ -1,0 +1,152 @@
+## Prerequisites
+
+### hca-util
+
+The hca-util is a command line based tool that assists with data upload to HCA DCP upload areas. To be able to use hca-util you will need:
+
+- Python3 installed on your computer
+
+- Credential information emailed to you by your wrangler. If you don't have the following information, please email wrangler-team@data.humancellatlas.org to obtain these credentials.
+1. a unique folder identifier that identifies your personal upload area. This should be kept secure and not shared with others outside your research group. e.g. `72ca5e3f-dacf-427a-a8a4-ecf15789006d`
+1. Your AWS access key e.g. `AKIAI44QH8DHBEXAMPLE`
+1. Your AWS secret key e.g. `je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY`
+
+#### Installation
+
+Check that you have Python 3 installed by opening a terminal and running the following command:
+
+```
+which python3
+```
+
+It should return the location of your Python 3 installation e.g.
+
+```
+/path/to/bin/python3
+```
+
+If nothing is returned it means you do not have Python 3 installed. 
+
+There are many tutorials online for this so please follow one that makes sense to you and suits your operating system. One example can be found here: https://realpython.com/installing-python/
+
+Once you have installed Python 3, in your terminal run the following command to install `hca-util`
+
+```
+pip3 install hca-util
+```
+
+#### Configuration
+
+Once installed, you can see the available commands by typing the following command in your terminal. 
+
+```shell script
+$ hca-util -h
+usage: hca-util [-h] [--profile PROFILE]
+                   {config,create,select,dir,clear,list,upload,download,delete}
+```
+
+The first time you use the tool it will need to be configured. To configure use the following command with the `AWS access key` and `AWS secret key` that you should have received via email.
+
+```
+hca-util config <YOUR ACCESS KEY> <YOUR SECRET KEY>
+```
+
+This would look something like:
+
+```
+$ hca-util config AKIAI44QH8DHBEXAMPLE je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY
+Credentials saved.
+Valid credentials
+```
+
+#### Selecting your folder
+
+Once configured, you need to select your upload area using the folder identifier you have been provided via email.
+
+```
+hca-util select <YOUR FOLDER IDENTIFIER>
+```
+
+For example:
+
+```
+$ hca-util select 72ca5e3f-dacf-427a-a8a4-ecf15789006d
+Selected 72ca5e3f-dacf-427a-a8a4-ecf15789006d
+
+```
+To view the folder you have selected use the `dir` command
+```
+$hca-util dir
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/
+```
+
+#### Uploading files
+
+Once your folder is selected you can use the `upload` command upload the files related to your project into the folder. 
+
+To upload a single file or space-separated list of files use the `-f` alongside the `upload` command. If files have spaces they must be escaped or enclosed in quotes. This would look something like:
+
+```
+$ hca-util upload -f /path/to/file/sample1_R1.fastq.gz
+Uploading...
+/path/to/file/sample1_R1.fastq.gz 2845965046 / 2845965046.0  (100.00%)
+
+$ hca-util upload -f /path/to/file/sample1_R1.fastq.gz "/path/to/file/dissociation protocol.pdf" /path/to/file/enrichment\ protocol.pdf
+Uploading...
+/path/to/file/sample1_R1.fastq.gz 2845965046 / 2845965046.0  (100.00%)
+/path/to/file/dissociation protocol.pdf 354 / 354.0  (100.00%)
+/path/to/file/enrichment protocol.pdf 354 / 354.0  (100.00%)
+```
+Upload all files in current working directory
+
+```
+$ hca-util upload -a
+Uploading...
+sample1_R1.fastq.gz  2845965046 / 2845965046.0  (100.00%)
+sample1_R2.fastq.gz  2845965046 / 2845965046.0  (100.00%)
+sample2_R1.fastq.gz  2845965046 / 2845965046.0  (100.00%)
+sample2_R2.fastq.gz  2845965046 / 2845965046.0  (100.00%)
+dissociation protocol.pdf 354 / 354.0  (100.00%)
+$
+```
+
+To check if all the files you expected to upload are present in your upload area use the `list` command with your folder identifier. 
+
+This should look something like: 
+
+```
+hca-util list 72ca5e3f-dacf-427a-a8a4-ecf15789006d
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R1.fastq.gz
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R2.fastq.gz
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample2_R1.fastq.gz
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample2_R2.fastq.gz
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/dissociation protocol.pdf
+```
+
+By default the upload command won't upload files that have the same name as files already present in the upload area. If you do need to overwrite a file with a different file of the same name, you will need to use the `-o` flag. For example:
+
+```
+$ hca-util upload -o -f /path/to/file/sample1_R1.fastq.gz
+Uploading...
+/path/to/file/sample1_R1.fastq.gz 2845965046 / 2845965046.0  (100.00%)
+```
+
+_Note that the `-o` needs to come before the `-f` OR after all the filenames._
+
+#### Deleting files
+
+To delete files from your upload area use the `delete` command.
+
+```
+delete sample1_R1.fastq.gz
+Deleting...
+Deleting 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R1.fastq.gz
+```
+
+If you cannot delete files from your upload area but would like to, please email wrangler-team@data.humancellatlas.org.
+
+#### Help!
+
+If you have any issues with uploading files or using the hca-util tool, please email wrangler-team@data.humancellatlas.org.
+
+Source code for tool can be found on github here: https://github.com/ebi-ait/hca-util
