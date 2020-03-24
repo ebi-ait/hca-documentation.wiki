@@ -105,7 +105,7 @@ sample1_R2.fastq.gz  2845965046 / 2845965046.0  (100.00%)
 sample2_R1.fastq.gz  2845965046 / 2845965046.0  (100.00%)
 sample2_R2.fastq.gz  2845965046 / 2845965046.0  (100.00%)
 dissociation protocol.pdf 354 / 354.0  (100.00%)
-$
+/path/to/file/enrichment protocol.pdf 354 / 354.0  (100.00%)
 ```
 
 To check if all the files you expected to upload are present in your upload area use the `list` command with your folder identifier. 
@@ -119,9 +119,10 @@ hca-util list 72ca5e3f-dacf-427a-a8a4-ecf15789006d
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample2_R1.fastq.gz
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample2_R2.fastq.gz
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/dissociation protocol.pdf
+72ca5e3f-dacf-427a-a8a4-ecf15789006d/enrichment protocol.pdf
 ```
 
-By default the upload command won't upload files that have the same name as files already present in the upload area. If you do need to overwrite a file with a different file of the same name, you will need to use the `-o` flag. For example:
+By default the upload command won't upload files that have the same name as files already present in the upload area. If you do need to overwrite an uploaded file with a file of the same name, you will need to use the `-o`* flag. For example:
 
 ```
 $ hca-util upload -o -f /path/to/file/sample1_R1.fastq.gz
@@ -129,14 +130,14 @@ Uploading...
 /path/to/file/sample1_R1.fastq.gz 2845965046 / 2845965046.0  (100.00%)
 ```
 
-_Note that the `-o` needs to come before the `-f` OR after all the filenames._
+*_Note that the `-o` flag needs to come before the `-f` OR after all the filenames._
 
 ## Deleting files
 
 To delete files from your upload area use the `delete` command.
 
 ```
-hca-util delete sample1_R1.fastq.gz
+$ hca-util delete sample1_R1.fastq.gz
 Deleting...
 Deleting 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R1.fastq.gz
 ```
