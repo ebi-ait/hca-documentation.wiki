@@ -108,10 +108,6 @@ dissociation protocol.pdf 354 / 354.0  (100.00%)
 enrichment protocol.pdf 354 / 354.0  (100.00%)
 ```
 
-_Note: If you change your mind and wish to cancel the upload hit `ctrl` + `z` to cancel the upload._
-
-Note that you can only upload files. You cannot create directories in the upload area.
-
 To check if all the files you expected to upload are present in your upload area use the `list` command
 
 This should look something like: 
@@ -134,7 +130,13 @@ Uploading...
 /path/to/file/sample1_R1.fastq.gz 2845965046 / 2845965046.0  (100.00%)
 ```
 
-*_Note that the `-o` flag needs to come before the `-f` OR after all the filenames._
+_**Notes:**_ 
+
+_* The `-o` flag needs to come before the `-f` OR after all the filenames._
+
+_* If you change your mind and wish to cancel the upload hit `ctrl` + `z` to cancel the upload._
+
+_* If there are sub-directories within a folder these will be ignored so please ensure all files to be uploaded are within the working directory._
 
 ## Deleting files
 
