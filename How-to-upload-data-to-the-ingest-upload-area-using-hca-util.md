@@ -108,7 +108,7 @@ dissociation protocol.pdf 354 / 354.0  (100.00%)
 enrichment protocol.pdf 354 / 354.0  (100.00%)
 ```
 
-_Note: If you change your mind and wish to cancel the upload hit `ctrl` + `z` to cancel the upload.
+_Note: If you change your mind and wish to cancel the upload hit `ctrl` + `z` to cancel the upload._
 
 Note that you can only upload files. You cannot create directories in the upload area.
 
