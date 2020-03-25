@@ -71,11 +71,7 @@ $ hca-util select 72ca5e3f-dacf-427a-a8a4-ecf15789006d
 Selected 72ca5e3f-dacf-427a-a8a4-ecf15789006d
 
 ```
-To view the folder you have selected use the `dir` command
-```
-$ hca-util dir
-72ca5e3f-dacf-427a-a8a4-ecf15789006d/
-```
+
 
 ## Uploading files
 
