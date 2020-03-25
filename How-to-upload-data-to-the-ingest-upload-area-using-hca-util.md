@@ -7,7 +7,7 @@ The hca-util is a command line based tool that assists with data upload to HCA u
 1. Python3 installed on your computer
 1. Basic knowledge of how to navigate the command line and run commands in a terminal, e.g. `cd` `ls` `pwd`
 1. Credential information emailed to you by your wrangler. If you don't have the following information, please email wrangler-team@data.humancellatlas.org to obtain these credentials.
-    1. A unique folder identifier that identifies your personal upload area. This should be kept secure and not shared with others outside your research group. e.g. `72ca5e3f-dacf-427a-a8a4-ecf15789006d`
+    1. A unique identifier that identifies your personal upload area. This should be kept secure and not shared with others outside your research group. e.g. `72ca5e3f-dacf-427a-a8a4-ecf15789006d`
     1. Your AWS access key e.g. `AKIAI44QH8DHBEXAMPLE`
     1. Your AWS secret key e.g. `je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY`. Keep this key safe and do not pass it to users who should not have access to upload files or see the files you have uploaded. In particular, do not record this key in any public place such as a public Github repository.
 
@@ -57,12 +57,12 @@ Credentials saved.
 Valid credentials
 ```
 
-## Selecting your folder
+## Selecting your upload area
 
-Once configured, you need to `select` your upload area using the folder identifier you have been provided via email.
+Once configured, you need to `select` your upload area using the identifier you have been provided via email.
 
 ```
-hca-util select <YOUR FOLDER IDENTIFIER>
+hca-util select <YOUR IDENTIFIER>
 ```
 
 For example:
@@ -76,7 +76,7 @@ Selected 72ca5e3f-dacf-427a-a8a4-ecf15789006d
 
 ## Uploading files
 
-Once your folder is selected you can use the `upload` command upload the files related to your project into the folder. 
+Once your upload area is selected you can use the `upload` command upload the files related to your project into the upload area. 
 
 To upload a single file or space-separated list of files use the `-f` alongside the `upload` command. If files have spaces they must be escaped or enclosed in quotes. This would look something like:
 
@@ -167,7 +167,6 @@ $ hca-util list
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/
 No item
 ```
-
 
 If you cannot delete files from your upload area but would like to, please email wrangler-team@data.humancellatlas.org.
 
