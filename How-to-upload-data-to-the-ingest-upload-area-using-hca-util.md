@@ -5,6 +5,7 @@
 The hca-util is a command line based tool that assists with data upload to HCA upload areas. To be able to use hca-util you will need:
 
 1. Python3 installed on your computer
+1. Basic knowledge of how to navigate the command line and run commands in a terminal, e.g. `cd` `ls` `pwd`
 1. Credential information emailed to you by your wrangler. If you don't have the following information, please email wrangler-team@data.humancellatlas.org to obtain these credentials.
     1. A unique folder identifier that identifies your personal upload area. This should be kept secure and not shared with others outside your research group. e.g. `72ca5e3f-dacf-427a-a8a4-ecf15789006d`
     1. Your AWS access key e.g. `AKIAI44QH8DHBEXAMPLE`
