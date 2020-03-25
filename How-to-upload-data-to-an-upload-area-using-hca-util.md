@@ -1,8 +1,6 @@
 ## Prerequisites
 
-### hca-util
-
-The hca-util is a command line based tool that assists with data upload to HCA upload areas. To be able to use hca-util you will need:
+`hca-util` is a command line based tool that assists with data upload to HCA upload areas. To be able to use `hca-util` you will need:
 
 1. Python3 installed on your computer
 1. Basic knowledge of how to navigate the command line and run commands in a terminal, e.g. `cd` `ls` `pwd`
