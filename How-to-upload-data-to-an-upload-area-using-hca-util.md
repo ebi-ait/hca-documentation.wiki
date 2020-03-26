@@ -36,6 +36,13 @@ Once you have installed Python 3, in your terminal run the following command to 
 ```
 pip3 install hca-util
 ```
+
+Once installed, you can see the available commands by typing the following command in your terminal. 
+
+```shell script
+hca-util -h
+```
+
 If this succeeds continue to the [configuration](#configuration) section.
 
 Depending on your Python installation you may need to use `sudo` to install the tool in your system directory. If the above command gives a `Permission denied` error, try using the following command:
@@ -68,11 +75,7 @@ You can now continue with configuring the tool.
 
 ## Configuration
 
-Once installed, you can see the available commands by typing the following command in your terminal. 
 
-```shell script
-hca-util -h
-```
 
 The first time you use the tool it will need to be configured. The configuration creates an AWS profile called `hca-util` that will give you the appropriate permissions to upload to your upload area. 
 
