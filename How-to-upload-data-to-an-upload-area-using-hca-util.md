@@ -64,6 +64,8 @@ After running the `source` command you should see the name of the environment in
 pip3 install hca-util
 ```
 
+You can now continue with configuring the tool.
+
 ## Configuration
 
 Once installed, you can see the available commands by typing the following command in your terminal. 
