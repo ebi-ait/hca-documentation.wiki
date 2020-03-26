@@ -9,7 +9,7 @@
     1. Your AWS access key e.g. `AKIAI44QH8DHBEXAMPLE`
     1. Your AWS secret key e.g. `je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY`. 
 
-Keep these credentials safe and do not pass them to users who should not have access to upload files or see the files you have uploaded. In particular, do not record these credentials in any public place such as a public Github repository.
+    Keep these credentials safe and do not pass them to users who should not have access to upload files or see the files you have uploaded. In particular, do not record these credentials in any public place such as a public Github repository.
 
 If you are missing any of the prerequisites above, please contact wrangler-team@data.humancellatlas.org for guidance. 
 
