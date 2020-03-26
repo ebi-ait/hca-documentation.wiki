@@ -36,7 +36,7 @@ Once you have installed Python 3, in your terminal run the following command to 
 ```
 pip3 install hca-util
 ```
-If this succeeds continue to the [Configuration](#configuration) section.
+If this succeeds continue to the [configuration](#configuration) section.
 
 Depending on your Python installation you may need to use `sudo` to install the tool in your system directory. If the above command gives a `Permission denied` error, try using the following command:
 
@@ -44,7 +44,7 @@ Depending on your Python installation you may need to use `sudo` to install the 
 sudo pip3 install hca-util
 ```
 
-You will then be prompted for your system password. If this succeeds continue to the configuration section below.
+You will then be prompted for your system password. If this succeeds continue to the [configuration](#configuration) section below.
 
 ### Installing `hca-util` in a virtual environment
 
