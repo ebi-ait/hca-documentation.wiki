@@ -106,9 +106,8 @@ For example:
 ```
 $ hca-util select 72ca5e3f-dacf-427a-a8a4-ecf15789006d
 Selected 72ca5e3f-dacf-427a-a8a4-ecf15789006d
-
 ```
-
+You are now ready to upload files to your upload area!
 
 ## Uploading files
 
