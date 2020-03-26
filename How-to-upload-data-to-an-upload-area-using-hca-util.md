@@ -29,15 +29,24 @@ It should return the location of your Python 3 installation e.g.
 
 If nothing is returned it means you do not have Python 3 installed. 
 
-There are many tutorials online for this so please follow one that makes sense to you and suits your operating system. One example can be found here: https://realpython.com/installing-python/
+There are many tutorials online for installing python so please follow one that makes sense to you and suits your operating system or contact your system administrator for help. One example can be found here: https://realpython.com/installing-python/
 
 Once you have installed Python 3, in your terminal run the following command to install `hca-util`
 
 ```
 pip3 install hca-util
 ```
+If this succeeds continue to the [Configuration](configuration) section.
 
-## Configuration
+Depending on your Python installation you may need to use `sudo` to install the tool in your system directory. If the above command gives a `Permission denied` error, try using the following command
+
+```
+sudo pip3 install hca-util
+```
+
+You will then be prompted for your system password. 
+
+## [Configuration](#configuration)
 
 Once installed, you can see the available commands by typing the following command in your terminal. 
 
