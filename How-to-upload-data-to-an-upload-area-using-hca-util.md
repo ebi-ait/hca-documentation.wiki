@@ -166,7 +166,7 @@ _**Notes:**_
 
 _* The `-o` flag needs to come before the `-f` OR after all the filenames._
 
-_* If you change your mind and wish to cancel the upload hit `ctrl` + `z` to cancel the upload._
+_* If you change your mind and wish to cancel the upload hit `ctrl` + `c` to cancel the upload._
 
 _* If there are sub-directories within a folder these will be ignored so please ensure all files to be uploaded are within the working directory._
 
