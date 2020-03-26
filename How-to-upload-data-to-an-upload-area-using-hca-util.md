@@ -44,7 +44,23 @@ Depending on your Python installation you may need to use `sudo` to install the 
 sudo pip3 install hca-util
 ```
 
-You will then be prompted for your system password. 
+You will then be prompted for your system password. If this succeeds continue to the configuration section below.
+
+If this doesn't work we recommend creating a  [virtual environment](https://docs.python.org/3/tutorial/venv.html) to install the package.
+
+To create an environment called `hca_util_env`, use the following commands:
+
+```
+cd /location/of/virtual/env
+python3 -m venv hca_util_env
+source hca_util_env/bin/activate
+```
+
+After running the source command you should see the name of the environment in brackets at the beginning of the terminal line and you should be able to install and run the `hca-util` tool within this environment as follows:
+
+```
+pip install hca-util
+```
 
 ## Configuration
 
