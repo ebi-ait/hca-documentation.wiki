@@ -38,7 +38,7 @@ pip3 install hca-util
 ```
 If this succeeds continue to the [Configuration](#configuration) section.
 
-Depending on your Python installation you may need to use `sudo` to install the tool in your system directory. If the above command gives a `Permission denied` error, try using the following command
+Depending on your Python installation you may need to use `sudo` to install the tool in your system directory. If the above command gives a `Permission denied` error, try using the following command:
 
 ```
 sudo pip3 install hca-util
@@ -46,7 +46,9 @@ sudo pip3 install hca-util
 
 You will then be prompted for your system password. If this succeeds continue to the configuration section below.
 
-If this doesn't work we recommend creating a  [virtual environment](https://docs.python.org/3/tutorial/venv.html) to install the package.
+### Installing `hca-util` in a virtual environment
+
+If the above process fails we recommend creating a  [virtual environment](https://docs.python.org/3/tutorial/venv.html) to install the `hca-util` tool. 
 
 To create an environment called `hca_util_env`, use the following commands:
 
@@ -56,10 +58,10 @@ python3 -m venv hca_util_env
 source hca_util_env/bin/activate
 ```
 
-After running the source command you should see the name of the environment in brackets at the beginning of the terminal line and you should be able to install and run the `hca-util` tool within this environment as follows:
+After running the `source` command you should see the name of the environment in brackets at the beginning of the terminal line i.e `(hca_util_env)` and you should be able to install and run the `hca-util` tool within this environment as follows:
 
 ```
-pip install hca-util
+pip3 install hca-util
 ```
 
 ## Configuration
