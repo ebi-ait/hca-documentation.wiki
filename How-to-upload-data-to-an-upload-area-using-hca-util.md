@@ -46,7 +46,7 @@ sudo pip3 install hca-util
 
 You will then be prompted for your system password. 
 
-## [Configuration](#configuration)
+## Configuration
 
 Once installed, you can see the available commands by typing the following command in your terminal. 
 
