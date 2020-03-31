@@ -105,7 +105,8 @@ This will be default create an upload area with upload (u) and delete (x) permis
 
 ```
 $ hca-util create UPLOADAREANAME
-Created upload area with UUID c31944a3-483f-47e7-862d-20085a539f51 and name UPLOADAREANAME
+Created upload area with UUID c31944a3-483f-47e7-862d-20085a539f51 and 
+name UPLOADAREANAME
 ```
 Replace UPLOADAREANAME with a name of your choice.
 
@@ -117,7 +118,8 @@ $ hca-util create UPLOADAREANAME -p {u,ud,ux,udx}
 -p {u,ud,ux,udx}   allowed actions (permissions) on new area. u for
                      upload, x for delete and d for download. Default is ux
 
-Created upload area with UUID c31944a3-483f-47e7-862d-20085a539f51 and name UPLOADAREANAME
+Created upload area with UUID c31944a3-483f-47e7-862d-20085a539f51 and 
+name UPLOADAREANAME
 ```
 
 As you can see above, this returns a UUID for that user area. **The UUID is used to uniquely identifier the area and is the ID that you now need to send to the user.** The name is just for tracking purposes as different upload areas can have the same name.
