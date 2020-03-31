@@ -138,6 +138,7 @@ e91caaf0-9199-42c1-87cb-1ea5049309a7/ ux  UPLOADAREANAME
 4 items
 ```
 
+As mentioned above ux refers to the permissions of the upload area for the user, which by default is upload (u) and delete (x).
 _Note that within the system itself currently the only human-readable way to identify an area is through its name. As an administrator team, you may want to keep a spreadsheet of further details noting the purpose of different upload areas. A future iteration of `hca-util` may be able to keep additional details_
 
 ## Delete an upload area
