@@ -188,7 +188,7 @@ Deleting...
 Deleting 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R1.fastq.gz  Done.
 ```
 
-To delete all files in the selected directory, use the `-a` flag with the `delete` command. For example:
+To delete all files in the selected area, use the `-a` flag with the `delete` command. For example:
 
 ```
 $ hca-util delete -a
