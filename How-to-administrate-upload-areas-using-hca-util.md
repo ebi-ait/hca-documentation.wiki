@@ -148,4 +148,6 @@ Deleting...
 c31944a3-483f-47e7-862d-20085a539f51/
 ```
 
+For more information about the select command please see [[How to upload data to an upload area using hca util]]
+
 **Please take great care when executing this command. No backups are being kept for upload areas so when it's gone, it's gone!**
