@@ -101,13 +101,24 @@ The actions below are only available to administrators. However, as an administr
 One of your chief tasks as an administrator will be to create upload areas that you can pass on to users wish to upload data.
 
 To create an upload area run the command
+This will be default create an upload area with upload (u) and delete (x) permissions for the user (admin will always have full permissions).
 
 ```
 $ hca-util create UPLOADAREANAME
 Created upload area with UUID c31944a3-483f-47e7-862d-20085a539f51 and name UPLOADAREANAME
 ```
-
 Replace UPLOADAREANAME with a name of your choice.
+
+To create an upload area with different permissions run the command
+
+```
+$ hca-util create UPLOADAREANAME -p {u,ud,ux,udx}
+
+-p {u,ud,ux,udx}   allowed actions (permissions) on new area. u for
+                     upload, x for delete and d for download. Default is ux
+
+Created upload area with UUID c31944a3-483f-47e7-862d-20085a539f51 and name UPLOADAREANAME
+```
 
 As you can see above, this returns a UUID for that user area. **The UUID is used to uniquely identifier the area and is the ID that you now need to send to the user.** The name is just for tracking purposes as different upload areas can have the same name.
 
@@ -127,7 +138,7 @@ e91caaf0-9199-42c1-87cb-1ea5049309a7/ ux  UPLOADAREANAME
 4 items
 ```
 
-_Note that within the system itself curently the only human-readable way to identify an area is through its name. As an administrator team, you may want to keep a spreadsheet of further details noting the purpose of different upload areas. A future iteration of `hca-util` may be able to keep additional details_
+_Note that within the system itself currently the only human-readable way to identify an area is through its name. As an administrator team, you may want to keep a spreadsheet of further details noting the purpose of different upload areas. A future iteration of `hca-util` may be able to keep additional details_
 
 ## Delete an upload area
 Once you're sure that an upload area is no longer required you will want to delete it. For example, when all uploaded files have sucessfully entered archives.
