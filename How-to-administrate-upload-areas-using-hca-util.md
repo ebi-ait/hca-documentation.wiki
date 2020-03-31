@@ -161,6 +161,15 @@ Deleting...
 c31944a3-483f-47e7-862d-20085a539f51/
 ```
 
+You may want to confirm the upload area has been deleted. To do this you can use the list command, as below:
+
+```
+$ hca-util list -b
+03b929c3-5e63-440d-9ab8-d48e160fd28c/ ux  areatest1 
+3cb83d50-2be9-4aad-a58f-a44970606f2c/ ux  yetanotherpkgjustinc 
+e91caaf0-9199-42c1-87cb-1ea5049309a7/ ux  UPLOADAREANAME 
+3 items
+```
 For more information about the select command please see [[How to upload data to an upload area using hca util]]
 
 **Please take great care when executing this command. No backups are being kept for upload areas so when it's gone, it's gone!**
