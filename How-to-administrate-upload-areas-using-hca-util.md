@@ -107,9 +107,7 @@ $ hca-util create UPLOADAREANAME
 Created upload area with UUID c31944a3-483f-47e7-862d-20085a539f51 and name UPLOADAREANAME
 ```
 
-Replace UPLOADAREANAME with a name of your choice. 
-
-_Please note that upload area names must have a length of 1 to 36 characters and consist only of alphanumeric characters. This restriction may be lifted shortly._
+Replace UPLOADAREANAME with a name of your choice.
 
 As you can see above, this returns a UUID for that user area. **The UUID is used to uniquely identifier the area and is the ID that you now need to send to the user.** The name is just for tracking purposes as different upload areas can have the same name.
 
