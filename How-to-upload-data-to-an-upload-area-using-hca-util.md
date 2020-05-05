@@ -136,6 +136,10 @@ Uploading...
 To upload all files in your current working directory, you specify the `-a` flag as follows:
 
 ```
+ covid-util upload -a
+```
+This would look something like:
+```
 $ hca-util upload -a
 Uploading...
 sample1_R1.fastq.gz  2845965046 / 2845965046.0  (100.00%)
