@@ -113,34 +113,35 @@ You are now ready to upload files to your upload area!
 
 Once your upload area is selected you can use the `upload` command upload the files related to your project into the upload area. 
 
-To upload a single file or space-separated list of files use the `-f` alongside the `upload` command. If files have spaces they must be escaped or enclosed in quotes. 
+To upload a single file or space-separated list of files specify the relative or absolute path to each file after the `upload` command. If files have spaces they must be escaped or enclosed in quotes. 
 
 ```
-covid-util upload -f /path/to/file/
+hca-util upload /path/to/file/file1.txt /path/to/file/file2.txt 
 ```
 
 This would look something like:
 
 ```
-$ hca-util upload -f /path/to/file/sample1_R1.fastq.gz
+$ hca-util upload /path/to/file/sample1_R1.fastq.gz /path/to/file/sample1_R2.fastq.gz
 Uploading...
 /path/to/file/sample1_R1.fastq.gz 2845965046 / 2845965046.0  (100.00%)
+/path/to/file/sample1_R2.fastq.gz 2845965046 / 2845965046.0  (100.00%)
 
-$ hca-util upload -f /path/to/file/sample1_R1.fastq.gz "/path/to/file/dissociation protocol.pdf" /path/to/file/enrichment\ protocol.pdf
+$ hca-util upload /path/to/file/sample1_R1.fastq.gz "/path/to/file/dissociation protocol.pdf" /path/to/file/enrichment\ protocol.pdf
 Uploading...
 /path/to/file/sample1_R1.fastq.gz 2845965046 / 2845965046.0  (100.00%)
 /path/to/file/dissociation protocol.pdf 354 / 354.0  (100.00%)
 /path/to/file/enrichment protocol.pdf 354 / 354.0  (100.00%)
 ```
 
-To upload all files in your current working directory, you specify the `-a` flag as follows:
+To upload all files in a directory, specify the path of the directory or use the `.` operator to upload all files in your current working directory:
 
 ```
- covid-util upload -a
+hca-util upload .
 ```
 This would look something like:
 ```
-$ hca-util upload -a
+$ hca-util upload .
 Uploading...
 sample1_R1.fastq.gz  2845965046 / 2845965046.0  (100.00%)
 sample1_R2.fastq.gz  2845965046 / 2845965046.0  (100.00%)
