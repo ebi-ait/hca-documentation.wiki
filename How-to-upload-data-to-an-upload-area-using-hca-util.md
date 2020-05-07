@@ -203,6 +203,7 @@ To delete all files in the selected area, use the `-a` flag with the `delete` co
 
 ```
 $ hca-util delete -a
+Confirm delete all contents from 72ca5e3f-dacf-427a-a8a4-ecf15789006d/? Y/y to proceed:
 Deleting...
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R2.fastq.gz
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample2_R1.fastq.gz
