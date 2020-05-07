@@ -168,7 +168,7 @@ hca-util list
 By default the upload command won't upload files that have the same name as files already present in the upload area. If you do need to overwrite an uploaded file with a file of the same name, you will need to use the `-o`* flag. For example:
 
 ```
-$ hca-util upload -o -f /path/to/file/sample1_R1.fastq.gz
+$ hca-util upload -o /path/to/file/sample1_R1.fastq.gz
 Uploading...
 /path/to/file/sample1_R1.fastq.gz 2845965046 / 2845965046.0  (100.00%)
 ```
