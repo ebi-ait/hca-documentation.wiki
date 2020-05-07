@@ -111,15 +111,15 @@ You are now ready to upload files to your upload area!
 
 ## Uploading files
 
-Once your upload area is selected you can use the `upload` command upload the files related to your project into the upload area. 
+Once your upload area is selected you can use the `upload` command upload the files related to your project into the upload area. The command works by specifying either a path to a file, a space separated list of paths to files, or a path to a directory. Sub-directories of a provided directory path are ignored.
 
-To upload a single file or space-separated list of files specify the relative or absolute path to each file after the `upload` command. If files have spaces they must be escaped or enclosed in quotes. 
+To upload a single file or space-separated list of files, specify the relative or absolute path to each file after the `upload` command. If files have spaces they must be escaped or enclosed in quotes:
 
 ```
-hca-util upload /path/to/file/file1.txt /path/to/file/file2.txt 
+hca-util upload /path/to/file/file1.txt "/path/to/file/file 2.txt"
 ```
 
-This would look something like:
+This could look something like:
 
 ```
 $ hca-util upload /path/to/file/sample1_R1.fastq.gz /path/to/file/sample1_R2.fastq.gz
@@ -134,12 +134,14 @@ Uploading...
 /path/to/file/enrichment protocol.pdf 354 / 354.0  (100.00%)
 ```
 
-To upload all files in a directory, specify the path of the directory or use the `.` operator to upload all files in your current working directory:
+To upload all files in a directory, specify the path to the directory or use the `.` operator to upload all files in your current working directory:
 
 ```
 hca-util upload .
 ```
+
 This would look something like:
+
 ```
 $ hca-util upload .
 Uploading...
@@ -165,7 +167,7 @@ hca-util list
 72ca5e3f-dacf-427a-a8a4-ecf15789006d/enrichment protocol.pdf
 ```
 
-By default the upload command won't upload files that have the same name as files already present in the upload area. If you do need to overwrite an uploaded file with a file of the same name, you will need to use the `-o`* flag. For example:
+By default the upload command won't upload files that have the same name as files already present in the upload area. If you do need to overwrite an uploaded file with a file of the same name, you will need to use the `-o` flag. For example:
 
 ```
 $ hca-util upload -o /path/to/file/sample1_R1.fastq.gz
@@ -175,26 +177,24 @@ Uploading...
 
 _**Notes:**_ 
 
-_* The `-o` flag needs to come before the `-f` OR after all the filenames._
-
 _* If you change your mind and wish to cancel the upload hit `ctrl` + `c` to cancel the upload._
 
-_* If there are sub-directories within a folder these will be ignored so please ensure all files to be uploaded are within the working directory._
+_* If there are sub-directories within a folder these will be ignored so please ensure all files to be uploaded are within provided path._
 
 ## Deleting files
 
 To delete files from your upload area use the `delete` command.
 
-To delete a single file or list of specified files, use the `delete` command with the `-f` flag.
+To delete a single file or list of specified files, use the `delete` command with the filename.
 
 ```
-hca-util delete -f <FILENAME>
+hca-util delete <FILENAME>
 ```
 
 For example:
 
 ```
-$ hca-util delete -f sample1_R1.fastq.gz
+$ hca-util delete sample1_R1.fastq.gz
 Deleting...
 Deleting 72ca5e3f-dacf-427a-a8a4-ecf15789006d/sample1_R1.fastq.gz  Done.
 ```
