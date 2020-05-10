@@ -132,6 +132,7 @@ Uploading...
 /path/to/file/sample1_R1.fastq.gz 2845965046 / 2845965046.0  (100.00%)
 /path/to/file/dissociation protocol.pdf 354 / 354.0  (100.00%)
 /path/to/file/enrichment protocol.pdf 354 / 354.0  (100.00%)
+Successful upload.
 ```
 
 To upload all files in a directory, specify the path to the directory or use the `.` operator to upload all files in your current working directory:
