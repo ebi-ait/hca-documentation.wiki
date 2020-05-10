@@ -229,13 +229,14 @@ Source code for tool can be found on github here: https://github.com/ebi-ait/hca
 Periodically there will be updates to the tool to fix bugs and release new features. The latest version of the tool can be installed using the `upgrade` command.
 
 ```
-pip3 install --upgrade --no-cache hca-util
+$ pip3 install --upgrade --no-cache hca-util
+Successfully installed hca-util-0.2.3
 ```
-We suggest using the no-cache command in order to avoid issues relating to storing old packages.
+We suggest using the no-cache flag in order to avoid issues relating to storing old packages.
 
 You can also check the version of the tool:
 
 ```
-hca-util --version
+$ hca-util --version
 hca-util 0.2.3
 ```
