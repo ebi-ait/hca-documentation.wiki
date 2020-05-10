@@ -223,3 +223,19 @@ If you cannot delete files from your upload area but would like to, please email
 If you have any issues with uploading files or using the hca-util tool, please email wrangler-team@data.humancellatlas.org.
 
 Source code for tool can be found on github here: https://github.com/ebi-ait/hca-util
+
+## Updating the tool
+
+Periodically there will be updates to the tool to fix bugs and release new features. The latest version of the tool can be installed using the `upgrade` command.
+
+```
+pip3 install --upgrade --no-cache hca-util
+```
+We suggest using the no-cache command in order to avoid issues relating to storing old packages.
+
+You can also check the version of the tool:
+
+```
+hca-util --version
+hca-util 0.2.3
+```
