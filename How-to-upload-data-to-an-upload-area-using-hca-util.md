@@ -186,7 +186,7 @@ _* If you change your mind and wish to cancel the upload hit `ctrl` + `c` to can
 
 _* If there are sub-directories within a folder these will be ignored so please ensure all files to be uploaded are within provided path._
 
-_* If there are file names with space(s) these should be quoted, for any command, for example `hca-util delete 'a file name' 'another file'`._
+_* If there are file names with space(s) these should be quoted for any command, for example `hca-util upload 'a file name' 'another file'`._
 
 ## Deleting files
 
