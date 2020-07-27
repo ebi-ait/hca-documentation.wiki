@@ -176,10 +176,15 @@ For more information about the select command please see [[How to upload data to
 
 ## Sync data to the ingest s3 bucket
 
-Transfer data that a contributor uploaded to the upload area that you created as described above.
+First you will need to select the appropriate upload area (using the uuid that you gave the contributor).
+Then, you can transfer the data that a contributor uploaded from the selected upload area to the ingest UI upload area.
 
 ```
-$ hca-util sync <path to uuid>
+$ hca-util select <upload area uuid>
+```
+
+```
+$ hca-util sync <path to ingest upload area uuid>
 ```
 
 The format of <path to uuid> should be: s3://org-hca-data-archive-upload-_ENV_/_UUID_/
