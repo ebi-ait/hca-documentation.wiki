@@ -174,7 +174,9 @@ For more information about the select command please see [[How to upload data to
 
 **Please take great care when executing this command. No backups are being kept for upload areas so when it's gone, it's gone!**
 
-## Sync data to the ingest s3 bucket: transfer data that a contributor uploaded to the upload area that you created as described above
+## Sync data to the ingest s3 bucket
+
+Transfer data that a contributor uploaded to the upload area that you created as described above.
 
 ```
 $ hca-util sync <path to uuid>
