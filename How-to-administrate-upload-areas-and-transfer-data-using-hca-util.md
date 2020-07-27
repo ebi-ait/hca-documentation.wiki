@@ -1,12 +1,16 @@
 # Why this document?
-`hca-util` is a command line based tool that assists with data upload to HCA upload areas and data transfer (sync) between s3 buckets. There are two types of users
+`hca-util` is a command line based tool that assists with data upload to the HCA. This guide outlines how to do the following steps using the `hca-util` tool.
+* Create a new upload area where a contributor can upload their data
+* Data transfer (sync) from a contributor's upload area to an ingest production s3 bucket
+
+There are two types of users
 
 * **Administrators** who can create upload areas, list them and delete them and
 * **Users** who can upload files to areas given to them by administrators.
 
 Administrators can also do everything a user can do.
 
-This document is a guide for administrators. If you are a user or an administrator who wants to perform user actions please see [[How to upload data to an upload area using hca util]].
+This document is a **guide for administrators**. If you are a user or an administrator who wants to perform user actions please see [[How to upload data to an upload area using hca util]].
 
 # Prerequisites
 To be able to use `hca-util` you will need:
