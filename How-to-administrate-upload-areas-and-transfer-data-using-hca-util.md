@@ -149,11 +149,10 @@ As mentioned above ux refers to the permissions of the upload area for the user,
 _Note that within the system itself currently the only human-readable way to identify an area is through its name. As an administrator team, you may want to keep a spreadsheet of further details noting the purpose of different upload areas. A future iteration of `hca-util` may be able to keep additional details_
 
 ## Delete an upload area
-Once you're sure that an upload area is no longer required you will want to delete it. For example, when all uploaded files have sucessfully entered archives.
 
-**Please make every effort to delete upload areas that are no longer required. This is so that a) it's easier to see which areas are actually in use and b) to reduce storage costs. Hence, this is particularly important for upload areas that contain a large amount of data**
+**In order to avoid paying for vast amounts of upload areas, please make every effort to delete upload areas that are no longer required.** Upload areas which are created for the transfer of data from other public archives to an hca-util upload area should be deleted once all data files have been synced to ingest production and are shown as valid. Upload areas containing data from primary Contributors **should not** be deleted. This is to account for any possible problems during downstream DCP processing and also because Contributors sometimes come back to us to provide additional experiment files and it can be  easier for them to re-use the same upload area.
 
-To delete an area, select it an then run the delete command. For example,
+To delete an area, select it and then run the delete command. For example,
 
 ```
 $ hca-util select c31944a3-483f-47e7-862d-20085a539f51
