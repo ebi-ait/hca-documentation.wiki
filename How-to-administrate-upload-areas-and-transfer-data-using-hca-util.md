@@ -17,7 +17,7 @@ To be able to use `hca-util` you will need:
 
 1. Python3 installed on your computer
 1. Basic knowledge of how to navigate the command line and run commands in a terminal, e.g. `cd`, `ls`, `pwd`
-1. Administrator credentials. You can get these by contacting an existing administrator. The credentials consist of:
+1. Administrator credentials. You can get these by from [here](https://console.aws.amazon.com/secretsmanager/home?region=us-east-1#/secret?name=hca%2Futil%2Faws-access-keys) or contacting an existing administrator. The credentials consist of:
     1. An AWS access key e.g. `AKIAI44QH8DHBEXAMPLE`
     1. An AWS secret key e.g. `je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY`. 
 
