@@ -190,4 +190,6 @@ $ hca-util select <upload area uuid>
 $ hca-util sync <path to ingest upload area uuid>
 ```
 
+hca-util sync will overwrite any existing files already present in the hca-util upload area, it will not skip them. 
+
 The format of <path to uuid> should be: s3://org-hca-data-archive-upload-_ENV_/_UUID_/
