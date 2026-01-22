@@ -226,9 +226,47 @@ If you cannot delete files from your upload area but would like to, please email
 
 ## Help!
 
-If you have any issues with uploading files or using the hca-util tool, please email wrangler-team@data.humancellatlas.org.
-
 Source code for tool can be found on github here: https://github.com/ebi-ait/hca-util
+
+If you have any issues with uploading files or using the hca-util tool, please email the following at [wrangler-team@data.humancellatlas.org](mailto:wrangler-team@data.humancellatlas.org):
+- The full console output of running the hca-util command
+- The list of contents of the files directory, e.g `ls > files.txt`
+- Python, hca-util versions: `python --version;pip show hca-util;hca-util --version`
+
+### Error Messages
+#### Error message: failed upload
+Error code: HCAU-ERR-0001
+
+Too many open files 
+
+The likely cause of this error message is that the process opens more file descriptors than the system limit.
+
+If you encounter this error message you can try to increase the system limit: \
+For example: \
+`ulimit -n 1024`
+
+Alternatively you can batch the file upload: \
+`ls | xargs -n20 hca-util upload`
+
+If these approaches don’t solve the error, please reach out to us via email at  [wrangler-team@data.humancellatlas.org](mailto:wrangler-team@data.humancellatlas.org) and provide: 
+
+- The output in your console from when you ran the hca-util upload command until the error message: Failed upload 
+
+- The output of the following commands
+```
+python --version 
+pip show hca-util 
+hca-util --version 
+hca-util list
+ulimit -n
+sysctl -n hw.ncpu
+```
+
+
+#### Could not connect to the endpoint URL
+Error code: HCAU-ERR-0002
+
+This is a consequence of the first error. When file descriptors are exhausted, the process cannot create new network connections to AWS S3, leading to connection failures.
 
 ## Updating the tool
 
